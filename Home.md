@@ -31,3 +31,13 @@ o = {
   .b = "foo"
 }
 ```
+
+and with flow typing, the shorthand could be supported (though enabling this would forbid es2015+ object shorthand).
+_this is probably a bad idea though._
+```
+type Item {
+  a: number
+  b: string
+}
+const o: Item = {1, "foo"}
+```
